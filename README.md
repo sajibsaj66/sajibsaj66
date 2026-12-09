@@ -179,16 +179,43 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
 
 ---
 
+
 ## GitHub Statistics
 
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=sajibsaj66&show_icons=true&theme=default&hide_border=true"
+    alt="GitHub Stats"
+  />
+</p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=sajibsaj66&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <br><br>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sajibsaj66&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=sajibsaj66&layout=compact&langs_count=8&theme=default&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=sajibsaj66&theme=default&hide_border=true"
+    alt="GitHub Streak Stats"
+  />
 </p>
 
 ---
+
+## Profile Views
+
+<p align="left">
+  <img
+    src="https://komarev.com/ghpvc/?username=sajibsaj66&label=Profile%20Views&color=blue&style=flat"
+    alt="Profile Views"
+  />
+</p>
+
+---
+
 
 ## Profile Views
 
