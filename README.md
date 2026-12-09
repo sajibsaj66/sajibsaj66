@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.deshit-bd.com" target="_blank">Website</a> |
   <a href="mailto:sajibsaj66@gmail.com">Email</a> |
+  <a href="https://wa.me/8801537570379" target="_blank">WhatsApp</a> |
   <a href="https://www.linkedin.com/in/shamsul-alam-sajib-662460201" target="_blank">LinkedIn</a> |
   <a href="https://www.hackerrank.com/profile/sajibsaj66" target="_blank">HackerRank</a> |
   <a href="https://leetcode.com/u/sajibsaj66/" target="_blank">LeetCode</a>
@@ -20,7 +21,7 @@
 
 I am a results-driven Full-Stack Developer and AI/ML Engineer with over 17 years of industrial experience, specializing in cross-platform mobile applications, scalable web solutions, and intelligent software systems.
 
-Having developed and delivered more than 120+ real-world applications, I focus on building high-performance, secure, scalable, and user-centric software solutions.
+Having developed and delivered more than 40+ real-world applications, I focus on building high-performance, secure, scalable, and user-centric software solutions.
 
 My expertise includes Flutter, MERN Stack, Python, Machine Learning, Deep Learning, Generative AI, and modern backend technologies.
 
@@ -44,13 +45,12 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
 ### AI, Machine Learning & Deep Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge"/>
 </p>
 
 ### Generative AI & LLM Technologies
@@ -61,8 +61,7 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLM_Development-000000?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vector_Database-005571?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LLM_Development-000000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RAG_Applications-4B0082?style=for-the-badge"/>
 </p>
 
@@ -71,7 +70,7 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
 <p>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
@@ -93,7 +92,6 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 </p>
 
@@ -170,15 +168,7 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
 - [HackerRank – Problem Solving & Certifications](https://www.hackerrank.com/profile/sajibsaj66)
 - [LeetCode – Data Structures & Algorithms](https://leetcode.com/u/sajibsaj66/)
 
-<!-- LeetCode Stats Card -->
-<!--
-<p align="left">
-  <img src="https://leetcard.jacoblin.cool/sajibsaj66?theme=light&font=Roboto&ext=activity" alt="LeetCode Stats Card"/>
-</p>
--->
-
 ---
-
 
 ## GitHub Statistics
 
@@ -207,7 +197,7 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
 
 ## Profile Views
 
-<p align="left">
+<p align="center">
   <img
     src="https://komarev.com/ghpvc/?username=sajibsaj66&label=Profile%20Views&color=blue&style=flat"
     alt="Profile Views"
@@ -216,30 +206,35 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
 
 ---
 
+## Let's Collaborate
 
-## Profile Views
+I'm open to freelance opportunities, software development projects, business partnerships, and remote collaborations.
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=sajibsaj66&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+Whether you need a scalable web application, cross-platform mobile app, backend system, or AI-powered solution, feel free to get in touch.
+
+<p align="center">
+  <strong>Have a Project or Business Inquiry?</strong>
+  <br><br>
+  <a href="https://wa.me/8801537570379" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-Contact_Me_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Contact"/>
+  </a>
+  <br><br>
+  <strong>WhatsApp: +880 1537-570379</strong>
+  <br>
+  <a href="mailto:sajibsaj66@gmail.com">sajibsaj66@gmail.com</a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shamsul-alam-sajib-662460201">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.deshit-bd.com">
+    <img src="https://img.shields.io/badge/Website-Visit-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-## Let's Collaborate
-
-I'm open to freelance opportunities, software development partnerships, AI/ML projects, and remote collaborations.
-
-If you're building innovative products, developing scalable applications, or exploring AI-powered solutions, let's connect and build something impactful together!
-
 <p align="center">
   <strong>Let's Build Something Amazing Together!</strong>
-</p>
-
-<p align="center">
-  <a href="mailto:sajibsaj66@gmail.com">
-    <img src="https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/shamsul-alam-sajib-662460201">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
 </p>
