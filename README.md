@@ -181,12 +181,11 @@ I enjoy developing end-to-end applications, integrating AI-powered solutions, bu
 
 ## GitHub Statistics
 
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sajibsaj66&theme=default&hide_border=true" alt="GitHub Streak Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=sajibsaj66&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=sajibsaj66&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats"/>
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajibsaj66&layout=compact&theme=default&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sajibsaj66&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
